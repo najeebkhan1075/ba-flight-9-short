@@ -1,0 +1,1122 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.095
+ },
+ {
+  "word": "jumbo",
+  "start": 0.135,
+  "end": 0.418
+ },
+ {
+  "word": "jet",
+  "start": 0.458,
+  "end": 0.648
+ },
+ {
+  "word": "lost",
+  "start": 0.688,
+  "end": 0.924
+ },
+ {
+  "word": "all",
+  "start": 0.964,
+  "end": 1.154
+ },
+ {
+  "word": "four",
+  "start": 1.194,
+  "end": 1.43
+ },
+ {
+  "word": "engines",
+  "start": 1.47,
+  "end": 1.849
+ },
+ {
+  "word": "inside",
+  "start": 1.889,
+  "end": 2.22
+ },
+ {
+  "word": "an",
+  "start": 2.26,
+  "end": 2.402
+ },
+ {
+  "word": "invisible",
+  "start": 2.442,
+  "end": 2.915
+ },
+ {
+  "word": "volcano",
+  "start": 2.955,
+  "end": 3.333
+ },
+ {
+  "word": "cloud,",
+  "start": 3.373,
+  "end": 3.704
+ },
+ {
+  "word": "then",
+  "start": 3.744,
+  "end": 3.981
+ },
+ {
+  "word": "restarted",
+  "start": 4.021,
+  "end": 4.494
+ },
+ {
+  "word": "them",
+  "start": 4.534,
+  "end": 4.771
+ },
+ {
+  "word": "in",
+  "start": 4.811,
+  "end": 4.953
+ },
+ {
+  "word": "midair.",
+  "start": 4.993,
+  "end": 5.371
+ },
+ {
+  "word": "On",
+  "start": 5.371,
+  "end": 5.49
+ },
+ {
+  "word": "the",
+  "start": 5.53,
+  "end": 5.689
+ },
+ {
+  "word": "twenty-fourth",
+  "start": 5.729,
+  "end": 6.283
+ },
+ {
+  "word": "of",
+  "start": 6.323,
+  "end": 6.442
+ },
+ {
+  "word": "June,",
+  "start": 6.482,
+  "end": 6.72
+ },
+ {
+  "word": "nineteen",
+  "start": 6.76,
+  "end": 7.117
+ },
+ {
+  "word": "eighty-two,",
+  "start": 7.157,
+  "end": 7.632
+ },
+ {
+  "word": "British",
+  "start": 7.672,
+  "end": 7.989
+ },
+ {
+  "word": "Airways",
+  "start": 8.029,
+  "end": 8.347
+ },
+ {
+  "word": "Flight",
+  "start": 8.387,
+  "end": 8.664
+ },
+ {
+  "word": "Nine",
+  "start": 8.704,
+  "end": 8.902
+ },
+ {
+  "word": "flew",
+  "start": 8.942,
+  "end": 9.14
+ },
+ {
+  "word": "from",
+  "start": 9.18,
+  "end": 9.378
+ },
+ {
+  "word": "Kuala",
+  "start": 9.418,
+  "end": 9.656
+ },
+ {
+  "word": "Lumpur",
+  "start": 9.696,
+  "end": 9.974
+ },
+ {
+  "word": "toward",
+  "start": 10.014,
+  "end": 10.291
+ },
+ {
+  "word": "Perth,",
+  "start": 10.331,
+  "end": 10.608
+ },
+ {
+  "word": "with",
+  "start": 10.648,
+  "end": 10.847
+ },
+ {
+  "word": "two",
+  "start": 10.887,
+  "end": 11.045
+ },
+ {
+  "word": "hundred",
+  "start": 11.085,
+  "end": 11.402
+ },
+ {
+  "word": "and",
+  "start": 11.442,
+  "end": 11.601
+ },
+ {
+  "word": "sixty-three",
+  "start": 11.641,
+  "end": 12.116
+ },
+ {
+  "word": "aboard.",
+  "start": 12.156,
+  "end": 12.473
+ },
+ {
+  "word": "At",
+  "start": 12.473,
+  "end": 12.587
+ },
+ {
+  "word": "thirty-seven",
+  "start": 12.627,
+  "end": 13.119
+ },
+ {
+  "word": "thousand",
+  "start": 13.159,
+  "end": 13.499
+ },
+ {
+  "word": "feet,",
+  "start": 13.539,
+  "end": 13.766
+ },
+ {
+  "word": "in",
+  "start": 13.806,
+  "end": 13.92
+ },
+ {
+  "word": "darkness",
+  "start": 13.96,
+  "end": 14.3
+ },
+ {
+  "word": "south",
+  "start": 14.34,
+  "end": 14.567
+ },
+ {
+  "word": "of",
+  "start": 14.607,
+  "end": 14.721
+ },
+ {
+  "word": "Java,",
+  "start": 14.761,
+  "end": 14.988
+ },
+ {
+  "word": "blue",
+  "start": 15.028,
+  "end": 15.217
+ },
+ {
+  "word": "sparks",
+  "start": 15.257,
+  "end": 15.522
+ },
+ {
+  "word": "danced",
+  "start": 15.562,
+  "end": 15.827
+ },
+ {
+  "word": "across",
+  "start": 15.867,
+  "end": 16.131
+ },
+ {
+  "word": "the",
+  "start": 16.171,
+  "end": 16.323
+ },
+ {
+  "word": "windscreen.",
+  "start": 16.363,
+  "end": 16.817
+ },
+ {
+  "word": "Radar",
+  "start": 16.817,
+  "end": 17.076
+ },
+ {
+  "word": "showed",
+  "start": 17.116,
+  "end": 17.419
+ },
+ {
+  "word": "clear",
+  "start": 17.459,
+  "end": 17.718
+ },
+ {
+  "word": "skies,",
+  "start": 17.758,
+  "end": 18.061
+ },
+ {
+  "word": "because",
+  "start": 18.101,
+  "end": 18.447
+ },
+ {
+  "word": "radar",
+  "start": 18.487,
+  "end": 18.746
+ },
+ {
+  "word": "sees",
+  "start": 18.786,
+  "end": 19.003
+ },
+ {
+  "word": "water,",
+  "start": 19.043,
+  "end": 19.345
+ },
+ {
+  "word": "not",
+  "start": 19.385,
+  "end": 19.558
+ },
+ {
+  "word": "dry",
+  "start": 19.598,
+  "end": 19.771
+ },
+ {
+  "word": "volcanic",
+  "start": 19.811,
+  "end": 20.2
+ },
+ {
+  "word": "ash.",
+  "start": 20.24,
+  "end": 20.457
+ },
+ {
+  "word": "Then",
+  "start": 20.457,
+  "end": 20.669
+ },
+ {
+  "word": "dust",
+  "start": 20.709,
+  "end": 20.922
+ },
+ {
+  "word": "and",
+  "start": 20.962,
+  "end": 21.132
+ },
+ {
+  "word": "a",
+  "start": 21.172,
+  "end": 21.257
+ },
+ {
+  "word": "sulphur",
+  "start": 21.297,
+  "end": 21.637
+ },
+ {
+  "word": "smell",
+  "start": 21.677,
+  "end": 21.931
+ },
+ {
+  "word": "crept",
+  "start": 21.971,
+  "end": 22.226
+ },
+ {
+  "word": "into",
+  "start": 22.266,
+  "end": 22.479
+ },
+ {
+  "word": "the",
+  "start": 22.519,
+  "end": 22.689
+ },
+ {
+  "word": "cabin,",
+  "start": 22.729,
+  "end": 23.026
+ },
+ {
+  "word": "while",
+  "start": 23.066,
+  "end": 23.321
+ },
+ {
+  "word": "Mount",
+  "start": 23.361,
+  "end": 23.616
+ },
+ {
+  "word": "Galunggung",
+  "start": 23.656,
+  "end": 24.124
+ },
+ {
+  "word": "erupted",
+  "start": 24.164,
+  "end": 24.504
+ },
+ {
+  "word": "unseen",
+  "start": 24.544,
+  "end": 24.841
+ },
+ {
+  "word": "below.",
+  "start": 24.881,
+  "end": 25.179
+ },
+ {
+  "word": "Engine",
+  "start": 25.179,
+  "end": 25.564
+ },
+ {
+  "word": "four",
+  "start": 25.604,
+  "end": 25.879
+ },
+ {
+  "word": "surged",
+  "start": 25.919,
+  "end": 26.304
+ },
+ {
+  "word": "and",
+  "start": 26.344,
+  "end": 26.564
+ },
+ {
+  "word": "flamed",
+  "start": 26.604,
+  "end": 26.989
+ },
+ {
+  "word": "out.",
+  "start": 27.029,
+  "end": 27.304
+ },
+ {
+  "word": "Within",
+  "start": 27.304,
+  "end": 27.557
+ },
+ {
+  "word": "a",
+  "start": 27.597,
+  "end": 27.669
+ },
+ {
+  "word": "minute,",
+  "start": 27.709,
+  "end": 27.998
+ },
+ {
+  "word": "the",
+  "start": 28.038,
+  "end": 28.182
+ },
+ {
+  "word": "other",
+  "start": 28.222,
+  "end": 28.439
+ },
+ {
+  "word": "three",
+  "start": 28.479,
+  "end": 28.695
+ },
+ {
+  "word": "fell",
+  "start": 28.735,
+  "end": 28.916
+ },
+ {
+  "word": "silent",
+  "start": 28.956,
+  "end": 29.208
+ },
+ {
+  "word": "too.",
+  "start": 29.248,
+  "end": 29.429
+ },
+ {
+  "word": "Luckily,",
+  "start": 29.429,
+  "end": 29.879
+ },
+ {
+  "word": "the",
+  "start": 29.919,
+  "end": 30.119
+ },
+ {
+  "word": "huge",
+  "start": 30.159,
+  "end": 30.409
+ },
+ {
+  "word": "jet",
+  "start": 30.449,
+  "end": 30.649
+ },
+ {
+  "word": "could",
+  "start": 30.689,
+  "end": 30.99
+ },
+ {
+  "word": "glide",
+  "start": 31.03,
+  "end": 31.33
+ },
+ {
+  "word": "for",
+  "start": 31.37,
+  "end": 31.57
+ },
+ {
+  "word": "miles.",
+  "start": 31.61,
+  "end": 31.96
+ },
+ {
+  "word": "Unluckily,",
+  "start": 31.96,
+  "end": 32.416
+ },
+ {
+  "word": "mountains",
+  "start": 32.456,
+  "end": 32.871
+ },
+ {
+  "word": "waited",
+  "start": 32.911,
+  "end": 33.201
+ },
+ {
+  "word": "below,",
+  "start": 33.241,
+  "end": 33.531
+ },
+ {
+  "word": "and",
+  "start": 33.571,
+  "end": 33.737
+ },
+ {
+  "word": "the",
+  "start": 33.777,
+  "end": 33.943
+ },
+ {
+  "word": "sea",
+  "start": 33.983,
+  "end": 34.149
+ },
+ {
+  "word": "was",
+  "start": 34.189,
+  "end": 34.355
+ },
+ {
+  "word": "the",
+  "start": 34.395,
+  "end": 34.561
+ },
+ {
+  "word": "other",
+  "start": 34.601,
+  "end": 34.849
+ },
+ {
+  "word": "choice.",
+  "start": 34.889,
+  "end": 35.221
+ },
+ {
+  "word": "Volcanic",
+  "start": 35.221,
+  "end": 35.694
+ },
+ {
+  "word": "ash",
+  "start": 35.734,
+  "end": 35.945
+ },
+ {
+  "word": "is",
+  "start": 35.985,
+  "end": 36.142
+ },
+ {
+  "word": "powdered",
+  "start": 36.182,
+  "end": 36.656
+ },
+ {
+  "word": "rock",
+  "start": 36.696,
+  "end": 36.958
+ },
+ {
+  "word": "and",
+  "start": 36.998,
+  "end": 37.209
+ },
+ {
+  "word": "glass.",
+  "start": 37.249,
+  "end": 37.617
+ },
+ {
+  "word": "Inside",
+  "start": 37.617,
+  "end": 37.95
+ },
+ {
+  "word": "hot",
+  "start": 37.99,
+  "end": 38.18
+ },
+ {
+  "word": "engines,",
+  "start": 38.22,
+  "end": 38.649
+ },
+ {
+  "word": "it",
+  "start": 38.689,
+  "end": 38.832
+ },
+ {
+  "word": "melted",
+  "start": 38.872,
+  "end": 39.205
+ },
+ {
+  "word": "like",
+  "start": 39.245,
+  "end": 39.483
+ },
+ {
+  "word": "glaze",
+  "start": 39.523,
+  "end": 39.808
+ },
+ {
+  "word": "in",
+  "start": 39.848,
+  "end": 39.991
+ },
+ {
+  "word": "an",
+  "start": 40.031,
+  "end": 40.174
+ },
+ {
+  "word": "oven.",
+  "start": 40.214,
+  "end": 40.499
+ },
+ {
+  "word": "For",
+  "start": 40.499,
+  "end": 40.658
+ },
+ {
+  "word": "sixteen",
+  "start": 40.698,
+  "end": 41.017
+ },
+ {
+  "word": "minutes,",
+  "start": 41.057,
+  "end": 41.414
+ },
+ {
+  "word": "Captain",
+  "start": 41.454,
+  "end": 41.772
+ },
+ {
+  "word": "Moody",
+  "start": 41.812,
+  "end": 42.051
+ },
+ {
+  "word": "and",
+  "start": 42.091,
+  "end": 42.25
+ },
+ {
+  "word": "his",
+  "start": 42.29,
+  "end": 42.449
+ },
+ {
+  "word": "crew",
+  "start": 42.489,
+  "end": 42.688
+ },
+ {
+  "word": "descended,",
+  "start": 42.728,
+  "end": 43.165
+ },
+ {
+  "word": "trying",
+  "start": 43.205,
+  "end": 43.484
+ },
+ {
+  "word": "restart",
+  "start": 43.524,
+  "end": 43.842
+ },
+ {
+  "word": "after",
+  "start": 43.882,
+  "end": 44.12
+ },
+ {
+  "word": "restart.",
+  "start": 44.16,
+  "end": 44.518
+ },
+ {
+  "word": "Near",
+  "start": 44.518,
+  "end": 44.738
+ },
+ {
+  "word": "thirteen",
+  "start": 44.778,
+  "end": 45.174
+ },
+ {
+  "word": "thousand",
+  "start": 45.214,
+  "end": 45.611
+ },
+ {
+  "word": "five",
+  "start": 45.651,
+  "end": 45.871
+ },
+ {
+  "word": "hundred",
+  "start": 45.911,
+  "end": 46.263
+ },
+ {
+  "word": "feet,",
+  "start": 46.303,
+  "end": 46.567
+ },
+ {
+  "word": "in",
+  "start": 46.607,
+  "end": 46.739
+ },
+ {
+  "word": "clean",
+  "start": 46.779,
+  "end": 47.043
+ },
+ {
+  "word": "air,",
+  "start": 47.083,
+  "end": 47.303
+ },
+ {
+  "word": "engine",
+  "start": 47.343,
+  "end": 47.651
+ },
+ {
+  "word": "four",
+  "start": 47.691,
+  "end": 47.911
+ },
+ {
+  "word": "roared",
+  "start": 47.951,
+  "end": 48.26
+ },
+ {
+  "word": "back.",
+  "start": 48.3,
+  "end": 48.564
+ },
+ {
+  "word": "Then",
+  "start": 48.564,
+  "end": 48.747
+ },
+ {
+  "word": "the",
+  "start": 48.787,
+  "end": 48.934
+ },
+ {
+  "word": "others",
+  "start": 48.974,
+  "end": 49.23
+ },
+ {
+  "word": "followed,",
+  "start": 49.27,
+  "end": 49.637
+ },
+ {
+  "word": "though",
+  "start": 49.677,
+  "end": 49.933
+ },
+ {
+  "word": "one",
+  "start": 49.973,
+  "end": 50.12
+ },
+ {
+  "word": "shook",
+  "start": 50.16,
+  "end": 50.38
+ },
+ {
+  "word": "so",
+  "start": 50.42,
+  "end": 50.53
+ },
+ {
+  "word": "badly",
+  "start": 50.57,
+  "end": 50.79
+ },
+ {
+  "word": "they",
+  "start": 50.83,
+  "end": 51.013
+ },
+ {
+  "word": "shut",
+  "start": 51.053,
+  "end": 51.236
+ },
+ {
+  "word": "it",
+  "start": 51.276,
+  "end": 51.386
+ },
+ {
+  "word": "down",
+  "start": 51.426,
+  "end": 51.61
+ },
+ {
+  "word": "again.",
+  "start": 51.65,
+  "end": 51.906
+ },
+ {
+  "word": "But",
+  "start": 51.906,
+  "end": 52.058
+ },
+ {
+  "word": "ash",
+  "start": 52.098,
+  "end": 52.251
+ },
+ {
+  "word": "had",
+  "start": 52.291,
+  "end": 52.443
+ },
+ {
+  "word": "sandblasted",
+  "start": 52.483,
+  "end": 52.94
+ },
+ {
+  "word": "the",
+  "start": 52.98,
+  "end": 53.132
+ },
+ {
+  "word": "windscreen",
+  "start": 53.172,
+  "end": 53.591
+ },
+ {
+  "word": "almost",
+  "start": 53.631,
+  "end": 53.897
+ },
+ {
+  "word": "opaque,",
+  "start": 53.937,
+  "end": 54.242
+ },
+ {
+  "word": "so",
+  "start": 54.282,
+  "end": 54.396
+ },
+ {
+  "word": "Moody",
+  "start": 54.436,
+  "end": 54.664
+ },
+ {
+  "word": "peered",
+  "start": 54.704,
+  "end": 54.971
+ },
+ {
+  "word": "through",
+  "start": 55.011,
+  "end": 55.315
+ },
+ {
+  "word": "a",
+  "start": 55.355,
+  "end": 55.431
+ },
+ {
+  "word": "side",
+  "start": 55.471,
+  "end": 55.662
+ },
+ {
+  "word": "window.",
+  "start": 55.702,
+  "end": 56.006
+ },
+ {
+  "word": "He",
+  "start": 56.006,
+  "end": 56.184
+ },
+ {
+  "word": "landed",
+  "start": 56.224,
+  "end": 56.64
+ },
+ {
+  "word": "safely",
+  "start": 56.68,
+  "end": 57.095
+ },
+ {
+  "word": "in",
+  "start": 57.135,
+  "end": 57.313
+ },
+ {
+  "word": "Jakarta.",
+  "start": 57.353,
+  "end": 57.888
+ },
+ {
+  "word": "Every",
+  "start": 57.888,
+  "end": 58.198
+ },
+ {
+  "word": "single",
+  "start": 58.238,
+  "end": 58.599
+ },
+ {
+  "word": "person",
+  "start": 58.639,
+  "end": 59.001
+ },
+ {
+  "word": "aboard",
+  "start": 59.041,
+  "end": 59.402
+ },
+ {
+  "word": "survived.",
+  "start": 59.442,
+  "end": 59.959
+ },
+ {
+  "word": "Afterwards,",
+  "start": 59.959,
+  "end": 60.465
+ },
+ {
+  "word": "airlines",
+  "start": 60.505,
+  "end": 60.885
+ },
+ {
+  "word": "learned",
+  "start": 60.925,
+  "end": 61.262
+ },
+ {
+  "word": "to",
+  "start": 61.302,
+  "end": 61.429
+ },
+ {
+  "word": "track",
+  "start": 61.469,
+  "end": 61.722
+ },
+ {
+  "word": "volcanoes",
+  "start": 61.762,
+  "end": 62.183
+ },
+ {
+  "word": "and",
+  "start": 62.223,
+  "end": 62.392
+ },
+ {
+  "word": "steer",
+  "start": 62.432,
+  "end": 62.685
+ },
+ {
+  "word": "far",
+  "start": 62.725,
+  "end": 62.894
+ },
+ {
+  "word": "around",
+  "start": 62.934,
+  "end": 63.229
+ },
+ {
+  "word": "ash",
+  "start": 63.269,
+  "end": 63.438
+ },
+ {
+  "word": "clouds.",
+  "start": 63.478,
+  "end": 63.815
+ },
+ {
+  "word": "Captain",
+  "start": 63.815,
+  "end": 64.159
+ },
+ {
+  "word": "Moody",
+  "start": 64.199,
+  "end": 64.457
+ },
+ {
+  "word": "had",
+  "start": 64.497,
+  "end": 64.67
+ },
+ {
+  "word": "announced",
+  "start": 64.71,
+  "end": 65.14
+ },
+ {
+  "word": "all",
+  "start": 65.18,
+  "end": 65.352
+ },
+ {
+  "word": "four",
+  "start": 65.392,
+  "end": 65.607
+ },
+ {
+  "word": "failures",
+  "start": 65.647,
+  "end": 66.034
+ },
+ {
+  "word": "calmly,",
+  "start": 66.074,
+  "end": 66.418
+ },
+ {
+  "word": "as",
+  "start": 66.458,
+  "end": 66.587
+ },
+ {
+  "word": "merely",
+  "start": 66.627,
+  "end": 66.928
+ },
+ {
+  "word": "a",
+  "start": 66.968,
+  "end": 67.054
+ },
+ {
+  "word": "small",
+  "start": 67.094,
+  "end": 67.353
+ },
+ {
+  "word": "problem.",
+  "start": 67.393,
+  "end": 67.78
+ }
+]

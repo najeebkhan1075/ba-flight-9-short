@@ -1,0 +1,140 @@
+{
+ "full_duration": 67.77975,
+ "sentence_sum_raw": 74.244957,
+ "scale": 0.9129205906873918,
+ "sentences": [
+  {
+   "sentence": "A jumbo jet lost all four engines inside an invisible volcano cloud, then restarted them in midair.",
+   "start": 0.0,
+   "end": 5.371,
+   "duration": 5.371,
+   "words": 17
+  },
+  {
+   "sentence": "On the twenty-fourth of June, nineteen eighty-two, British Airways Flight Nine flew from Kuala Lumpur toward Perth, with two hundred and sixty-three aboard.",
+   "start": 5.371,
+   "end": 12.473,
+   "duration": 7.102,
+   "words": 23
+  },
+  {
+   "sentence": "At thirty-seven thousand feet, in darkness south of Java, blue sparks danced across the windscreen.",
+   "start": 12.473,
+   "end": 16.817,
+   "duration": 4.343,
+   "words": 15
+  },
+  {
+   "sentence": "Radar showed clear skies, because radar sees water, not dry volcanic ash.",
+   "start": 16.817,
+   "end": 20.457,
+   "duration": 3.64,
+   "words": 12
+  },
+  {
+   "sentence": "Then dust and a sulphur smell crept into the cabin, while Mount Galunggung erupted unseen below.",
+   "start": 20.457,
+   "end": 25.179,
+   "duration": 4.722,
+   "words": 16
+  },
+  {
+   "sentence": "Engine four surged and flamed out.",
+   "start": 25.179,
+   "end": 27.304,
+   "duration": 2.125,
+   "words": 6
+  },
+  {
+   "sentence": "Within a minute, the other three fell silent too.",
+   "start": 27.304,
+   "end": 29.429,
+   "duration": 2.125,
+   "words": 9
+  },
+  {
+   "sentence": "Luckily, the huge jet could glide for miles.",
+   "start": 29.429,
+   "end": 31.96,
+   "duration": 2.531,
+   "words": 8
+  },
+  {
+   "sentence": "Unluckily, mountains waited below, and the sea was the other choice.",
+   "start": 31.96,
+   "end": 35.221,
+   "duration": 3.261,
+   "words": 11
+  },
+  {
+   "sentence": "Volcanic ash is powdered rock and glass.",
+   "start": 35.221,
+   "end": 37.617,
+   "duration": 2.396,
+   "words": 7
+  },
+  {
+   "sentence": "Inside hot engines, it melted like glaze in an oven.",
+   "start": 37.617,
+   "end": 40.499,
+   "duration": 2.883,
+   "words": 10
+  },
+  {
+   "sentence": "For sixteen minutes, Captain Moody and his crew descended, trying restart after restart.",
+   "start": 40.499,
+   "end": 44.518,
+   "duration": 4.019,
+   "words": 13
+  },
+  {
+   "sentence": "Near thirteen thousand five hundred feet, in clean air, engine four roared back.",
+   "start": 44.518,
+   "end": 48.564,
+   "duration": 4.046,
+   "words": 13
+  },
+  {
+   "sentence": "Then the others followed, though one shook so badly they shut it down again.",
+   "start": 48.564,
+   "end": 51.906,
+   "duration": 3.342,
+   "words": 14
+  },
+  {
+   "sentence": "But ash had sandblasted the windscreen almost opaque, so Moody peered through a side window.",
+   "start": 51.906,
+   "end": 56.006,
+   "duration": 4.1,
+   "words": 15
+  },
+  {
+   "sentence": "He landed safely in Jakarta.",
+   "start": 56.006,
+   "end": 57.888,
+   "duration": 1.882,
+   "words": 5
+  },
+  {
+   "sentence": "Every single person aboard survived.",
+   "start": 57.888,
+   "end": 59.959,
+   "duration": 2.071,
+   "words": 5
+  },
+  {
+   "sentence": "Afterwards, airlines learned to track volcanoes and steer far around ash clouds.",
+   "start": 59.959,
+   "end": 63.815,
+   "duration": 3.856,
+   "words": 12
+  },
+  {
+   "sentence": "Captain Moody had announced all four failures calmly, as merely a small problem.",
+   "start": 63.815,
+   "end": 67.78,
+   "duration": 3.965,
+   "words": 13
+  }
+ ]
+}

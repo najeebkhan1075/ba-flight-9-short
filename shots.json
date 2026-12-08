@@ -1,0 +1,86 @@
+{
+ "duration_s": 67.78,
+ "flash": [
+  161,
+  165
+ ],
+ "fps": 30,
+ "note": "1 hook silent 747 in ash cloud over volcano, 2 Kuala Lumpur airport boarding, 3 blue St Elmo sparks night, 4 radar clear board, 5 dust cabin volcano below, 6 engine four out then all silent, 7 luckily glide unluckily mountains/sea, 8 ash glaze oven analogy, 9 sixteen minutes restart attempts, 10 engine four roars back, 11 others follow one shut down, 12 sandblasted windscreen side window, 13 landed Jakarta survived golden, 14 track volcanoes map board, 15 small problem golden takeoff",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 161
+  },
+  {
+   "id": 2,
+   "a": 161,
+   "b": 374
+  },
+  {
+   "id": 3,
+   "a": 374,
+   "b": 504
+  },
+  {
+   "id": 4,
+   "a": 504,
+   "b": 614
+  },
+  {
+   "id": 5,
+   "a": 614,
+   "b": 755
+  },
+  {
+   "id": 6,
+   "a": 755,
+   "b": 883
+  },
+  {
+   "id": 7,
+   "a": 883,
+   "b": 1057
+  },
+  {
+   "id": 8,
+   "a": 1057,
+   "b": 1215
+  },
+  {
+   "id": 9,
+   "a": 1215,
+   "b": 1336
+  },
+  {
+   "id": 10,
+   "a": 1336,
+   "b": 1457
+  },
+  {
+   "id": 11,
+   "a": 1457,
+   "b": 1557
+  },
+  {
+   "id": 12,
+   "a": 1557,
+   "b": 1680
+  },
+  {
+   "id": 13,
+   "a": 1680,
+   "b": 1799
+  },
+  {
+   "id": 14,
+   "a": 1799,
+   "b": 1914
+  },
+  {
+   "id": 15,
+   "a": 1914,
+   "b": 2033
+  }
+ ]
+}

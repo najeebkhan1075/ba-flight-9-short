@@ -1,0 +1,4 @@
+# British Airways Flight 9 short
+Queue 4 #9 cartoon 3D short: British Airways Flight 9 (1982) — 747 from Kuala Lumpur toward Perth flew at night through Mount Galunggung volcanic ash at 37,000 feet, blue St Elmo sparks, radar clear, dust in cabin, all four engines flamed out, sixteen-minute glide, engines restarted in clean air near 13,500 feet (one later shut down), sandblasted windscreen, landed safely in Jakarta, everyone survived, airlines learned to track volcanoes and avoid ash. Captain Moody called it "a small problem".
+Composition BaFlight9Short, 2033 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/ba-flight-9-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest. GitHub is the render platform. Repo najeebkhan1075/ba-flight-9-short (no workflow files in repo push).
